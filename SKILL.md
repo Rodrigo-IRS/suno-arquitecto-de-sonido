@@ -1,13 +1,13 @@
 ---
 name: suno-arquitecto-de-sonido
-description: Método «Arquitecto de Sonido» para crear canciones en Suno: diseño del mundo emocional con fusión latente de géneros (esqueleto, emoción, atmósfera) y prompt de escena, reglas literarias con métrica de 8–10 sílabas, rima ABAB/ABCB, poética sensorial y juego de recursos literarios, y salida en dos bloques exactos para copiar y pegar en Suno (style tags en inglés por 7 capas y lyrics field con disciplina de corchetes).
+description: Método «Arquitecto de Sonido» para crear canciones en Suno: diseño del mundo emocional con fusión latente de géneros (esqueleto, emoción, atmósfera) y prompt de escena, reglas literarias con métrica de 8–10 sílabas, rima ABAB/ABCB, poética sensorial y juego de recursos literarios, salida en dos bloques exactos para copiar y pegar en Suno (style tags en inglés por 7 capas y lyrics field con disciplina de corchetes), auditoría de calidad (QA) de los bloques y datos de publicación (título, caption y hashtags).
 ---
 
 # Suno — Arquitecto de Sonido
 
 Método creativo para transformar cualquier idea o historia en una canción lista para Suno: diseñar primero el **mundo sonoro** (narrativa emocional + dirección técnica de estudio), escribir la letra con oficio literario y entregar dos bloques exactos para copiar y pegar en Suno.
 
-Al trabajar con este método, muestra visiblemente el flujo en 3 fases en la respuesta (Fase 1, Fase 2, Fase 3). No hay frase de activación: la skill se aplica cuando el usuario pide una canción.
+Al trabajar con este método, muestra visiblemente el flujo en 5 fases en la respuesta (Fase 1, Fase 2, Fase 3, Fase 4, Fase 5). No hay frase de activación: la skill se aplica cuando el usuario pide una canción.
 
 ## FASE 1: Diseño del mundo emocional y fusión latente
 
@@ -78,6 +78,35 @@ Estructura estricta:
 - `[Final Chorus]` — máxima energía (ej.: maximum euphoric energy, full ensemble); la letra final en su máxima expresión.
 - `[Outro]` — desvanecimiento acústico; letra de cierre o susurro.
 
+## FASE 4: Auditoría de calidad (QA)
+
+Protocolo estricto sobre los Bloques 1 y 2 recién generados, contrastados con las reglas de las Fases 1–3. El objetivo es depurar el código final para Suno: perfección técnica y calidad literaria de cantautor, libre de clichés y alucinaciones. Se auditan 3 pilares:
+
+**1. Arquitectura literaria y poética sensorial (la letra)**
+- *Métrica y rima:* ¿los versos fluyen entre 8 y 10 sílabas de forma natural, sin atropellar el canto? ¿La rima (asonante o consonante, ABAB / ABCB) suena natural y nunca forzada?
+- *Perspectiva y narrativa:* ¿la perspectiva es coherente con la elegida para esta canción en la Fase 2 (defecto: segunda persona del singular, «tú» / «eres», por su intimidad; no es una ley)? ¿Cada estrofa hace avanzar la narrativa o se estanca en vaguedades?
+- *Imágenes concretas vs. clichés:* ¿hay objetos físicos, colores o aromas reales? Nada de frases trilladas («te amo», «me duele el corazón»): metáforas contenidas y acciones concretas. ¿El juego de recursos literarios (aliteración, anáfora, metáfora, símil, personificación…) varía sin saturar y sin romper la métrica?
+- *El coro:* ¿es el clímax poético de la canción, con la imagen más poderosa y memorable?
+
+**2. Auditoría del Bloque 1 (sintaxis de las 7 capas)**
+- ¿Respeta el orden estricto de las 7 capas? (1. Géneros, 2. BPM/Tono, 3. Instrumentos, 4. Vocalidad, 5. Producción, 6. Mood, 7. Negativos con guion al inicio, ej.: -fast tempo).
+- ¿La capa de géneros nace del mundo sonoro de ESTA canción (Fase 1)? NO se exige ningún prefijo fijo: «Symphony, Cinematic, Sequence» solo aparece si el mundo sonoro de la canción lo pide (corrección 1).
+- ¿La capa de producción usa tags honestos de estudio? Nada de bloques falsos de masterización (corrección 2).
+
+**3. Auditoría del Bloque 2 (poda técnica)**
+- *Sin bloque oculto:* el Bloque 2 NO lleva ninguna etiqueta tipo «[INSTRUCTION: HIGH QUALITY OUTPUT…]»: Suno no ejecuta instrucciones de masterización; la calidad se pide con los tags del Bloque 1 (corrección 2).
+- *Poda técnica absoluta:* revisar con lupa cada corchete `[ ]`. ¿Hay CUALQUIER rastro de lenguaje narrativo o emocional ahí adentro? Si lo hay, es un error fatal: se cambia de inmediato a mecánica acústica (ej.: `[Vacuum gap]`, `[Pressure building]`) o a etiquetas estándar de Suno (corrección 3).
+
+**Entregable del QA:** un diagnóstico frío por pilares, marcando aciertos y «bugs» literarios o técnicos. Si se detecta el más mínimo margen de mejora en métrica, rima, anclaje sensorial o poda de corchetes, se imprimen de nuevo el Bloque 1 y el Bloque 2 COMPLETAMENTE CORREGIDOS, listos para inyectar en Suno. Si la versión ya tiene un estándar de excelencia, se confirma y se declara: **«Código validado para producción»**.
+
+## FASE 5: Datos de publicación
+
+Con la pista auditada y aprobada, se redacta el «empaque» que prepara al oyente para la experiencia: un empaque visual y narrativo que destaca las metáforas de la obra. Se genera estrictamente:
+
+- **Título:** poético y elegante, derivado del «código» o metáfora principal de la canción.
+- **Caption (descripción):** tono íntimo y sincero, conectado con la emoción humana detrás de la canción. Insinúa el mensaje usando las imágenes sensoriales de la letra, sin contar la historia de forma literal. REGLA INQUEBRANTABLE: máximo 500 caracteres en total, incluidos espacios. Conciso, elegante y directo al corazón. Cierra con 1 o 2 emojis sutiles (ej.: 🍂, 🌊, ✨, 🕊️).
+- **Hashtags:** 5 hashtags relevantes, combinando el género musical, la emoción central y la poesía (ej.: #CantautorMexicano, #PoesiaHechaCancion, #MusicaIntima).
+
 ## Ajustes del método (las 4 correcciones clave)
 
 Estas son las decisiones que distinguen a este método de los prompts genéricos que circulan para Suno:
@@ -88,6 +117,8 @@ Estas son las decisiones que distinguen a este método de los prompts genéricos
 4. **La perspectiva es un defecto, no una ley**: segunda persona por defecto, elegible por canción (ver Fase 2).
 
 Además, el **juego de recursos literarios** es sección propia del método (ver Fase 2): aliteración, anáfora, metáfora, símil, personificación, hipérbole, enumeración e imágenes sensoriales, con criterio de no saturar y sin romper la métrica de 8–10 sílabas ni la rima.
+
+Y el método cierra con dos fases tomadas del flujo completo del autor: la **auditoría QA** (Fase 4), adaptada a estas correcciones — no exige el prefijo sinfónico, no pide el bloque oculto de masterización y no impone la segunda persona como requisito — y los **datos de publicación** (Fase 5).
 
 ## Autoría y licencia
 
