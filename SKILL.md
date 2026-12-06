@@ -46,6 +46,8 @@ La letra debe **jugar** con los recursos literarios, empleándolos y variándolo
 
 **Criterio de uso:** cada recurso trabaja al servicio de la imagen y de la métrica — un recurso que rompe el conteo de 8–10 sílabas o fuerza la rima se reescribe o se descarta. Variedad sin saturación: en una canción típica bastan 3–5 recursos bien colocados, con la metáfora central reservada para el coro. El juego literario nunca sacrifica que la letra se entienda al primer escucha.
 
+**Inventario ampliado:** el catálogo completo de figuras — definición y ejemplo de cada una — vive en la referencia `recursos-literarios.md` de la skill compañera `espanol-editorial-perfecto`, del mismo autor. De ahí se toman los recursos menos frecuentes cuando la canción los pide: **sinestesia** («una voz dulce», «un color chillón»), **oxímoron** («silencio ensordecedor»), **gradación** (series en orden creciente hacia el clímax), **epífora** (repetición al final de los versos), **paralelismo**, **metonimia** y **sinécdoque**. La lista de arriba es el núcleo habitual; el catálogo es la reserva.
+
 ## FASE 3: Generación de salida (los bloques de Suno)
 
 Suno solo lee esta sección. Entrega dos bloques exactos para copiar y pegar.
@@ -86,6 +88,7 @@ Protocolo estricto sobre los Bloques 1 y 2 recién generados, contrastados con l
 - *Métrica y rima:* ¿los versos fluyen entre 8 y 10 sílabas de forma natural, sin atropellar el canto? ¿La rima (asonante o consonante, ABAB / ABCB) suena natural y nunca forzada?
 - *Perspectiva y narrativa:* ¿la perspectiva es coherente con la elegida para esta canción en la Fase 2 (defecto: segunda persona del singular, «tú» / «eres», por su intimidad; no es una ley)? ¿Cada estrofa hace avanzar la narrativa o se estanca en vaguedades?
 - *Imágenes concretas vs. clichés:* ¿hay objetos físicos, colores o aromas reales? Nada de frases trilladas («te amo», «me duele el corazón»): metáforas contenidas y acciones concretas. ¿El juego de recursos literarios (aliteración, anáfora, metáfora, símil, personificación…) varía sin saturar y sin romper la métrica?
+- *Inventario de recursos:* se listan los recursos realmente empleados, contrastados con el catálogo completo de la referencia `recursos-literarios.md` de `espanol-editorial-perfecto`. Dos fallos a detectar: la canción sostenida por un solo recurso repetido, y las **metáforas mezcladas que se pelean** — una misma imagen no puede ser un viaje y una guerra a la vez; cada metáfora manda en su territorio y la central gobierna el coro.
 - *El coro:* ¿es el clímax poético de la canción, con la imagen más poderosa y memorable?
 
 **2. Auditoría del Bloque 1 (sintaxis de las 7 capas)**
@@ -106,6 +109,7 @@ Con la pista auditada y aprobada, se redacta el «empaque» que prepara al oyent
 - **Título:** poético y elegante, derivado del «código» o metáfora principal de la canción.
 - **Caption (descripción):** tono íntimo y sincero, conectado con la emoción humana detrás de la canción. Insinúa el mensaje usando las imágenes sensoriales de la letra, sin contar la historia de forma literal. REGLA INQUEBRANTABLE: máximo 500 caracteres en total, incluidos espacios. Conciso, elegante y directo al corazón. Cierra con 1 o 2 emojis sutiles (ej.: 🍂, 🌊, ✨, 🕊️).
 - **Hashtags:** 5 hashtags relevantes, combinando el género musical, la emoción central y la poesía (ej.: #CantautorMexicano, #PoesiaHechaCancion, #MusicaIntima).
+- **Norma editorial:** el título y el caption se escriben con la norma del español de México de la skill compañera `espanol-editorial-perfecto` (criterio de la Academia Mexicana de la Lengua): tilde siempre en el adverbio *sólo* y en los pronombres demostrativos (*éste, ése, aquél*), comillas inglesas (" ") si el título o el caption citan algo, léxico mexicano natural y nada de leísmo. La letra misma conserva su licencia poética; el empaque, no.
 
 ## Ajustes del método (las 4 correcciones clave)
 
@@ -119,6 +123,8 @@ Estas son las decisiones que distinguen a este método de los prompts genéricos
 Además, el **juego de recursos literarios** es sección propia del método (ver Fase 2): aliteración, anáfora, metáfora, símil, personificación, hipérbole, enumeración e imágenes sensoriales, con criterio de no saturar y sin romper la métrica de 8–10 sílabas ni la rima.
 
 Y el método cierra con dos fases tomadas del flujo completo del autor: la **auditoría QA** (Fase 4), adaptada a estas correcciones — no exige el prefijo sinfónico, no pide el bloque oculto de masterización y no impone la segunda persona como requisito — y los **datos de publicación** (Fase 5).
+
+El método se apoya además en la skill compañera `espanol-editorial-perfecto`: su catálogo de recursos literarios alimenta la Fase 2 y el inventario de la auditoría de la Fase 4, y su norma editorial mexicana rige el título y el caption de la Fase 5. Su lenguaje claro, en cambio, no se aplica a las letras: la canción vive de la densidad y la imagen, no de la claridad funcional.
 
 ## Autoría y licencia
 
